@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical & AI Systems | Andrew DelQuadro</title>
+    <style>
+        :root { --primary:#0a2342;--secondary:#1a3a5c;--accent:#1976d2;--highlight:#4285f4;--light:#f8f9fa;--dark:#121212;--gray:#6b7280;--white:#ffffff;--shadow:0 4px 20px rgba(0,0,0,0.1);--radius:8px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; color: var(--dark); background: var(--white); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .navbar { background: var(--primary); padding: 1rem 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo a { color: var(--white); font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--white); }
+        .page-intro { padding: 4rem 2rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; text-align: center; }
+        .main-content { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .technical-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .technical-card { background: white; padding: 2.5rem; border-radius: var(--radius); box-shadow: 0 4px 15px rgba(0,0,0,0.06); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .technical-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+        .tech-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .technical-card h3 { color: var(--primary); margin-bottom: 1rem; font-weight: 600; }
+        .technical-card p { color: var(--gray); line-height: 1.7; }
+        .tech-detail { background: var(--light); padding: 1.5rem; border-radius: 6px; margin-top: 1rem; font-size: 0.95rem; }
+        .tech-highlight { background: linear-gradient(135deg, var(--accent), var(--highlight)); color: white; padding: 2.5rem; border-radius: var(--radius); margin-top: 2rem; }
+        .tech-highlight h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .tech-highlight p { opacity: 0.95; line-height: 1.8; max-width: 900px; margin: 0 auto; }
+        @media (max-width: 768px) { .navbar .container { flex-direction: column; gap: 1rem; } .nav-links { gap: 1rem; font-size: 0.9rem; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><a href="/">Andrew DelQuadro</a></div>
+            <ul class="nav-links">
+                <li><a href="/" style="color: var(--highlight); font-weight: 700;">Home</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/experience.html">Experience</a></li>
+                <li><a href="/technical.html" style="color: var(--highlight); font-weight: 700;">Technical & AI Systems</a></li>
+                <li><a href="/case-studies.html">Case Studies</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-intro">
+        <h1>Technical & AI Systems I've Built</h1>
+        <p>Beyond Traditional Marketing. Engineering the Infrastructure for Modern Growth</p>
+    </section>
+
+    <section class="main-content">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <p style="max-width: 800px; margin: 0 auto; color: var(--gray); font-size: 1.1rem;">
+                I've always been driven by a question: "How can we build systems that scale?" This isn't just about marketing tools, it is about creating infrastructure that compounds value over time. Every system I build is designed to get smarter as it runs, tie directly to revenue, and empower teams with clear visibility into performance.
+            </p>
+        </div>
+
+        <div class="technical-grid">
+            <div class="technical-card">
+                <div class="tech-icon">🤖</div>
+                <h3>MCP & Reporting Suite (ProofIQ)</h3>
+                <p>Engineered a comprehensive Model Context Protocol infrastructure with advanced reporting, enabling automated data collection, intelligent insights generation, and seamless integration across marketing stacks. Built for 29 active clients with AI assistant integration.</p>
+                <div class="tech-detail">
+                    <strong>Engineering excellence:</strong> Fixed critical bugs including 25–26x Meta conversion overstatement, double-counted spend bug across three platforms (LinkedIn, HubSpot, Simpli.fi), and misleading click-rate metrics. 23 production bugs fixed independently.
+                </div>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">📧</div>
+                <h3>Cold Email System (InboxIQ)</h3>
+                <p>Built enterprise-grade cold email infrastructure with domain authentication, deliverability optimization, automated workflows, and AI-powered personalization. Turns outbound email from a black box into measurable pipeline with real CRM impact tracking.</p>
+                <div class="tech-detail">
+                    <strong>Results:</strong> 85%+ deliverability rate, 6x response rate improvement, 10M+ emails sent monthly.
+                </div>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🎯</div>
+                <h3>Intent-Based Audience Building</h3>
+                <p>Developed sophisticated audience segmentation systems leveraging intent data signals, behavioral patterns, and predictive modeling to identify high-value prospects before they're actively searching. Built scalable activation frameworks for programmatic advertising.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🧠</div>
+                <h3>AI-Powered Marketing Stack</h3>
+                <p>Integrated AI/ML capabilities across marketing operations: predictive lead scoring, content optimization, automated personalization engines, and intelligent campaign orchestration that continuously learns and improves.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">📊</div>
+                <h3>Data Infrastructure & Pipelines</h3>
+                <p>Architected end-to-end data pipelines connecting marketing touchpoints, CRM systems, and analytics platforms for unified customer views, attribution tracking, and real-time performance reporting.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">⚙️</div>
+                <h3>Marketing Automation Architecture</h3>
+                <p>Designed multi-channel automation systems with sophisticated branching logic, dynamic content routing, and cross-platform synchronization to deliver personalized customer journeys at scale.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🔌</div>
+                <h3>API Integration Hub (16 Native Integrations)</h3>
+                <p>Built centralized integration layer connecting disparate marketing technologies. Connected natively to Google Ads, Meta, LinkedIn, Bing, Reddit, X/Twitter, AdRoll, Spotify Ads, Vibe CTV, Simpli.fi, HubSpot, Smartlead, GA4, Search Console, plus AudienceLab.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">📁</div>
+                <h3>DemandIQ & VisitorIQ Integration</h3>
+                <p>Contact-level B2B prospecting data synced from AudienceLab, built to replace buying static list-rental data with a live, filterable pool of real people. 500,000+ records carried over for single client syncs.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🤖</div>
+                <h3>CRD Master List Builder</h3>
+                <p>Cross-client record of every person matched to real SEC-registered investment adviser numbers. Fed by HubSpot, VisitorIQ, DemandIQ, and manual vendor uploads. 176,548 real matched records agency-wide.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🔄</div>
+                <h3>LinkedIn Retargeting Engine</h3>
+                <p>VisitorIQ- or HubSpot-sourced contact lists pushed directly into client LinkedIn accounts as retargeting audiences. Closing the loop from anonymous visitor to retargeted prospect.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🔐</div>
+                <h3>CASL Compliance Tracker</h3>
+                <p>Canadian contact compliance tracking built into audience management systems. Ensures regulatory adherence while maintaining data utility for targeting campaigns.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">🧪</div>
+                <h3>Bug Detection & Fix Framework</h3>
+                <p>Systematic approach to identifying and resolving reporting bugs. 76 real reporting gaps closed, each logged against specific client accounts with full audit trails for compliance.</p>
+            </div>
+
+            <div class="technical-card">
+                <div class="tech-icon">📱</div>
+                <h3>AI Assistant Integration Layer</h3>
+                <p>Built interfaces allowing AI assistants to call ProofIQ's 144 distinct reporting and campaign-management functions directly, enabling natural language query execution against marketing data.</p>
+            </div>
+        </div>
+
+        <div class="tech-highlight">
+            <h2>ProofIQ & InboxIQ Portfolio Summary</h2>
+            <p><strong>What these are:</strong><br>
+                ProofIQ is GK3 Capital's in-house marketing operations and reporting platform, built to replace manually stitching together data from a dozen separate ad and CRM dashboards for every client. It runs across 29 active clients today, connects natively to 16 distinct ad, CRM, and analytics platforms.<br><br>
+                InboxIQ is ProofIQ's cold-email operations module, built on top of Smartlead, that turns outbound email from a black box into something GK3 can actually report on: deliverability health, reply quality, and whether a cold-email campaign is producing real CRM pipeline.</p>
+        </div>
+
+        <div class="technical-grid" style="margin-top: 4rem;">
+            <div class="technical-card">
+                <h3>Scale</h3>
+                <ul>
+                    <li>29 active clients across RIAs, fund managers, and portfolio companies</li>
+                    <li>144 distinct tools callable through ProofIQ</li>
+                    <li>16 native platform integrations (built directly against each platform's API)</li>
+                    <li>Platform coverage varies by client's actual media mix</li>
+                </ul>
+            </div>
+
+            <div class="technical-card">
+                <h3>Integration Categories</h3>
+                <ul>
+                    <li><strong>Paid search & social:</strong> Google Ads, Meta, LinkedIn, Bing, Reddit, X/Twitter, AdRoll, ChatGPT Ads</li>
+                    <li><strong>Audio & CTV:</strong> Spotify Ads, Vibe (CTV)</li>
+                    <li><strong>Display:</strong> Simpli.fi</li>
+                    <li><strong>CRM & email:</strong> HubSpot, Smartlead (InboxIQ)</li>
+                    <li><strong>Web analytics:</strong> GA4, Search Console</li>
+                    <li><strong>Prospecting data:</strong> AudienceLab (DemandIQ + VisitorIQ)</li>
+                </ul>
+            </div>
+
+            <div class="technical-card">
+                <h3>InboxIQ Capabilities</h3>
+                <ul>
+                    <li>Cold-email KPI reporting over rolling 90-day window</li>
+                    <li>Sending-inbox deliverability health per domain</li>
+                    <li>InboxIQ → HubSpot pipeline matching</li>
+                    <li>Per-email and per-sequence-step performance</li>
+                    <li>Reply-intent classification</li>
+                    <li>Subject-line performance ranking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container" style="text-align: center; padding: 3rem 2rem; color: var(--gray); font-size: 0.9rem;">
+        <p>&copy; 2026 Andrew DelQuadro. All rights reserved.</p>
+        <p>VP of Marketing & Media</p>
+    </footer>
+</body>
+</html>

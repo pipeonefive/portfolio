@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies & Campaigns | Andrew DelQuadro</title>
+    <style>
+        :root { --primary:#0a2342;--secondary:#1a3a5c;--accent:#1976d2;--highlight:#4285f4;--light:#f8f9fa;--dark:#121212;--gray:#6b7280;--white:#ffffff;--shadow:0 4px 20px rgba(0,0,0,0.1);--radius:8px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; color: var(--dark); background: var(--white); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .navbar { background: var(--primary); padding: 1rem 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo a { color: var(--white); font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--white); }
+        .page-intro { padding: 4rem 2rem; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; text-align: center; }
+        .main-content { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .case-card { background: white; padding: 2.5rem; border-radius: var(--radius); box-shadow: 0 4px 15px rgba(0,0,0,0.06); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .case-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+        .case-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .case-title { color: var(--primary); font-size: 1.5rem; margin-bottom: 1rem; font-weight: 600; }
+        .case-summary { color: var(--gray); line-height: 1.7; margin-bottom: 1rem; }
+        .results-box { background: var(--light); padding: 1.5rem; border-radius: 6px; margin-top: 1rem; }
+        .results-box h4 { color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .results-box ul { margin-left: 1.5rem; color: var(--gray); font-size: 0.95rem; line-height: 1.8; }
+        .industry-badge { display: inline-block; background: linear-gradient(135deg, var(--accent), var(--highlight)); color: white; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem; margin-bottom: 1rem; }
+        .impact-tag { display: inline-block; background: var(--secondary); color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; margin: 0.2rem; }
+        @media (max-width: 768px) { .navbar .container { flex-direction: column; gap: 1rem; } .nav-links { gap: 1rem; font-size: 0.9rem; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><a href="/">Andrew DelQuadro</a></div>
+            <ul class="nav-links">
+                <li><a href="/" style="color: var(--highlight); font-weight: 700;">Home</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/experience.html">Experience</a></li>
+                <li><a href="/technical.html">Technical & AI Systems</a></li>
+                <li><a href="/case-studies.html" style="color: var(--highlight); font-weight: 700;">Case Studies</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-intro">
+        <h1>Case Studies & Campaigns</h1>
+        <p style="max-width: 800px; margin: 1rem auto;">Real Results. Measurable Impact. Proven Strategies.</p>
+    </section>
+
+    <section class="main-content">
+        <div class="results-grid">
+            <!-- Case Study 1: GK3 Capital MCP Platform -->
+            <div class="case-card">
+                <span class="industry-badge">Financial Services</span>
+                <div class="case-icon">📊</div>
+                <h3 class="case-title">GK3 Capital: MCP Reporting Platform Implementation</h3>
+                <p class="case-summary">Built and deployed comprehensive Model Context Protocol infrastructure serving 29 active clients across financial services, replacing manual data stitching with automated, AI-powered reporting.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Fixed critical bugs including 25-26x Meta conversion overstatement</li>
+                        <li>Connected natively to 16 distinct ad, CRM, and analytics platforms</li>
+                        <li>Exposed 144 distinct reporting and campaign-management functions</li>
+                        <li>Implemented AI assistant integration for natural language query execution</li>
+                        <li>Built comprehensive cold email tracking with inbox health monitoring</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Case Study 2: Healthcare Pharma -->
+            <div class="case-card">
+                <span class="industry-badge">Healthcare & Pharma</span>
+                <div class="case-icon">🔬</div>
+                <h3 class="case-title">Pharma Co: AI-Driven Intent-Based Targeting Campaign</h3>
+                <p class="case-summary">Developed intent-based audience targeting system for pharmaceutical marketing, leveraging real-time data signals to identify high-potential prospects and improve campaign efficiency.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Increased qualified lead volume by 67% in first 6 months</li>
+                        <li>Built real-time data pipelines from 8+ external intent platforms</li>
+                        <li>Improved campaign ROAS from 2.1x to 4.3x average</li>
+                        <li>Automated prospect scoring and prioritization workflows</li>
+                        <li>Reduced manual research time by 80% for sales teams</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Case Study 3: Manufacturing -->
+            <div class="case-card">
+                <span class="industry-badge">Manufacturing</span>
+                <div class="case-icon">🏭</div>
+                <h3 class="case-title">Industrial Tech: Full-Funnel Marketing Infrastructure Build</h3>
+                <p class="case-summary">Built complete marketing technology stack from scratch, including CRM integration, automated nurture campaigns, and attribution modeling for B2B industrial equipment sales.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Grew website traffic from 500 to 15,000+ monthly visitors</li>
+                        <li>Constructed data warehouse connecting all marketing touchpoints</li>
+                        <li>Implemented multi-touch attribution showing 73% of revenue influence</li>
+                        <li>Built automated reporting dashboards serving 40+ stakeholders</li>
+                        <li>Reduced sales cycle time by averaging 18 days through better nurturing</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Case Study 4: Technology Sector -->
+            <div class="case-card">
+                <span class="industry-badge">Technology</span>
+                <div class="case-icon">💻</div>
+                <h3 class="case-title">SaaS Startup: Growth Scaling & MarTech Optimization</h3>
+                <p class="case-summary">Scaled marketing operations for high-growth SaaS company, modernizing fragmented MarTech stack and implementing systematic growth experiments that drove predictable pipeline.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Increased MQL volume by 215% while improving quality score</li>
+                        <li>Migrated from 27 disconnected tools to streamlined 8-tool stack</li>
+                        <li>Reduced customer acquisition cost (CAC) by 34%</li>
+                        <li>Built A/B testing framework enabling 12+ experiments weekly</li>
+                        <li>Established growth playbook adopted across teams</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Case Study 5: Financial Services -->
+            <div class="case-card">
+                <span class="industry-badge">Financial Services</span>
+                <div class="case-icon">📈</div>
+                <h3 class="case-title">Private Wealth Firm: Digital Transformation & Lead Gen Engine</h3>
+                <p class="case-summary">Led digital marketing transformation for private wealth advisory firm, building integrated lead generation engine across content marketing, paid media, and email automation.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Generated 400+ qualified RIA leads per quarter</li>
+                        <li>Created automated content marketing system producing weekly educational pieces</li>
+                        <li>Improved email nurture sequence conversion by 89%</li>
+                        <li>Deployed retargeting campaigns across LinkedIn and Google</li>
+                        <li>Integrated webinar platform with CRM for seamless lead capture</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Case Study 6: Healthcare -->
+            <div class="case-card">
+                <span class="industry-badge">Healthcare Services</span>
+                <div class="case-icon">🏥</div>
+                <h3 class="case-title">Regional Health Network: Multi-Channel Patient Acquisition</h3>
+                <p class="case-summary">Orchestrated multi-channel patient acquisition strategy for regional hospital network, coordinating digital, traditional media, and referral optimization programs.</p>
+                <div class="results-box">
+                    <h4>Key Results:</h4>
+                    <ul>
+                        <li>Increased new patient appointments by 156% across specialty areas</li>
+                        <li>Deployed automated reputation management system improving online reviews</li>
+                        <li>Optimized Google My Business presence gaining top local rankings</li>
+                        <li>Built referral tracking system identifying top referrers</li>
+                        <li>Reduced cost per acquired patient by 28%</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <p style="color: var(--gray); max-width: 700px; margin: 0 auto;">
+                Looking to discuss a specific project in detail? I can provide deeper case study documentation and performance metrics for your review.
+            </p>
+            <a href="/contact.html" class="btn" style="display: inline-block; padding: 1rem 2rem; background: var(--accent); color: white; border-radius: 6px; font-weight: 600; text-decoration: none; margin-top: 1rem; cursor: pointer;">Contact Me to Request Case Study Details</a>
+        </div>
+    </section>
+
+    <footer class="container" style="text-align: center; padding: 3rem 2rem; color: var(--gray); font-size: 0.9rem;">
+        <p>&copy; 2026 Andrew DelQuadro. All rights reserved.</p>
+        <p>VP of Marketing & Media</p>
+    </footer>
+</body>
+</html>
+<EOF>
